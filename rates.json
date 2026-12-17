@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-16T21:54:55.675Z",
+  "updatedAt": "2026-12-17T02:38:57.789Z",
   "cbr": {
     "cnyRub": 12.4212,
     "eurRub": 89.8602
   },
   "vtbCnySell": 12.5,
   "vtbSource": "GitHub Variable VTB_CNY_RATE",
-  "vtbObservedAt": "2026-12-16T21:54:55.675Z"
+  "vtbObservedAt": "2026-12-17T02:38:57.790Z"
 }
